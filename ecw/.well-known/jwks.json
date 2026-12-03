@@ -2,11 +2,11 @@
   "keys": [
     {
       "kty": "RSA",
-      "n": "oJ7VhRw6pXnINd1oQ1SnDDGgWXEYuoE5CHWCyrbqaB42gdMq5zp167mYblJaocjR0WfQ2bfFEjdyZHQ8hqVS-fTFEiJyneg3-BTDZ7xwgtYMKKZEJbx37ADyZZXoT-m-7H5hz1gcGWTn3m4Q7u00NZNWt5WmJalffsG30_06VACKf_F6LD9eAjGY6yTHeIrSODoGizL9LhKBIt6wAu05SOATITmLuDpC7rguBBnrpX7ImMHwjbpjZbRYiaPLL8mnYkB7_YajtDHAdrBZNNt8q2UEV_kMWBqmG_JPx8LeRIq2Wcb3_DJktGGZzaZMWQ8TSp5VxxUZw5WVsrQMg7x2A3B0RiY0tCC4NSolA96se37_5eg4SrGzO0ss49v_zZmEBb8NjWAOqR4q4MBP0_gR8JpIDeiRBSDx9C8pvP02yoA3sj85iro09HN6mCmnxylL7wYdTxcFcm5-rPGOVCzg-pYuSnruh03aZmoiroo8CiS_-FUvaHk7REjJ5ZGh7D4T",
-      "e": "AQAB",
       "kid": "smarterfhir-ecw-key-01",
       "alg": "RS384",
-      "use": "sig"
+      "use": "sig",
+      "n": "t9PQ114rc3tNBiap86JlSJ0ZR4GR9F7wLWuauNWrh0hneI8N9asPm0p_ePsUJQCpna_If0tOvnl1VFCr5H2M9UZmF-HDmy5GjRdRVssBm_xBvyrXU0DvQdeZ1Avyn042qh8exRRg5Qex1AEyvuaE2YRyk934MxPtEf87F0mjUX03E-PYBJz10x9sTxM6eIgyB-PdmqHNhkRSyQKPTUCt4FPaiAY5FGHrsB-VT2kqkQlPihKj22zdAgxflFWqw_bgOSY_FGsb8_jLepTXyCGSDOWA-kqgocrLy_5vuDeyXBHZziqysC9VIbBuoHPJdM3dpvipfqRip-TGvKjKWNsQrw",
+      "e": "AQAB"
     }
   ]
 }
