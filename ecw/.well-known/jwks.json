@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "n": "oJ7VhRw6pXnINd1oQ1SnDDGgWXEYuoE5CHWCyrbqaB42gdMq5zp167mYblJaocjR0WfQ2bfFEjdyZHQ8hqVS-fTFEiJyneg3-BTDZ7xwgtYMKKZEJbx37ADyZZXoT-m-7H5hz1gcGWTn3m4Q7u00NZNWt5WmJalffsG30_06VACKf_F6LD9eAjGY6yTHeIrSODoGizL9LhKBIt6wAu05SOATITmLuDpC7rguBBnrpX7ImMHwjbpjZbRYiaPLL8mnYkB7_YajtDHAdrBZNNt8q2UEV_kMWBqmG_JPx8LeRIq2Wcb3_DJktGGZzaZMWQ8TSp5VxxUZw5WVsrQMg7x2A3B0RiY0tCC4NSolA96se37_5eg4SrGzO0ss49v_zZmEBb8NjWAOqR4q4MBP0_gR8JpIDeiRBSDx9C8pvP02yoA3sj85iro09HN6mCmnxylL7wYdTxcFcm5-rPGOVCzg-pYuSnruh03aZmoiroo8CiS_-FUvaHk7REjJ5ZGh7D4T",
+      "e": "AQAB",
+      "kid": "smarterfhir-ecw-key-01",
+      "alg": "RS384",
+      "use": "sig"
+    }
+  ]
+}
